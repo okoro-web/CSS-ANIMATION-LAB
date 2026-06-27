@@ -1,0 +1,622 @@
+*{
+  padding: 0;
+  margin: 0;  
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #EEF4FF;
+  --blue-light: #DBEAFE;
+  --blue-mid: #93C5FD;
+  --blue-main: #3B82F6;
+  --blue-dark: #1E40AF;
+  --blue-navy: #1E3A8A;
+  --white: #ffffff;
+  --text-muted: #64748B;
+}
+
+body{
+font-family: 'Inter', sans-serif;
+text-align: center;
+}
+
+section{
+  min-height: 100vh;
+  display: grid;
+  align-self: center;
+  justify-content: center;
+  margin: auto;
+
+}
+
+/* --------------------------------------------------------------------------------
+STYLING FOR FIRST SECTION OR FIRST PAGE 
+-------------------------------------------------------------------------------- */
+.hero{
+  position: relative;
+  background-color: var(--blue-light);
+
+}
+.hero p{
+  color: var(--blue-mid);
+  margin-bottom: 10px;
+}
+svg.big-text path{
+fill-opacity: 0;
+stroke: var(--blue-mid);
+fill:  var(--blue-navy);
+stroke-width: 3px;
+animation: svg 3s ease-in-out forwards;
+stroke-dasharray: 400;
+}
+
+
+
+svg.big-text{
+width: 80%;
+align-self: center;
+justify-self: center;
+z-index: 1;
+}
+
+   @keyframes svg {
+    0%{
+      stroke-dashoffset: 400;
+      scale: 0.5;
+    }
+    
+    80%{
+        fill-opacity: 0;
+
+    }
+    100%{
+       stroke-dashoffset: 0;
+       fill-opacity: 1;
+       scale: 1;
+    }
+}  
+
+.float-shape {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+.s1{
+  width: 80px;
+  top: 2.5%;
+  left: 5%;
+  animation: float 2s ease-in-out infinite alternate;
+}
+
+.s2{
+  width: 150px;
+  top: 2.5%;
+  right: 5%;
+  animation: float 2s ease-in-out infinite alternate;
+}
+
+.s3{
+  width: 200px;
+   bottom: 35%;
+  right: 10%;
+  animation: rotate 3s ease-in-out  infinite alternate;
+}
+
+.s4 {
+  width: 80px;
+  bottom: 5%;
+  left: 5%;
+  animation: float 2s ease-in-out infinite alternate;
+}
+
+.s5 { width: 50px; top: 45%; left: 2%; opacity: 0.5; animation: float 10s ease-in-out infinite alternate; }
+.s6 { width: 70px; top: 40%; right: 3%; opacity: 0.3; animation: float 7s ease-in-out infinite alternate; }
+.s7 { width: 90px; bottom: 15%; left: 8%; opacity: 0.2; animation: float 9s ease-in-out infinite alternate; }
+.s8 { width: 12px; top: 20%; left: 30%; opacity: 0.6; animation: twinkle 3s ease-in-out infinite alternate; }
+.s9 { width: 10px; top: 60%; right: 25%; opacity: 0.5; animation: twinkle 4s ease-in-out infinite alternate; }
+.s10 { width: 14px; bottom: 30%; left: 55%; opacity: 0.4; animation: twinkle 2.5s ease-in-out infinite alternate; }
+
+
+@keyframes rotate {
+  from { transform: rotate(0deg);
+
+    
+   }
+  to   { transform: rotate(200deg);
+  scale: 0.4;
+ }
+}
+
+
+@keyframes float {
+  0% { 
+    transform: translateY(0px);
+scale: 0.5;
+   }
+   80%{
+   transform: translateY(15px);
+   }
+  100%   { transform: translateY(-20px);
+    scale: 1;
+    
+   }
+}
+
+@keyframes twinkle {
+  from { opacity: 0.2; }
+  to   { opacity: 1; }
+}
+
+.wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 120%;
+  height: 80px;
+  stroke: var(--blue-mid);
+  stroke-width: 5px;
+  animation: wave-move 6s ease-in-out infinite alternate;
+}
+.wave path{
+  fill: var(--blue-main);
+  animation: bg-switch 3s ease-in infinite alternate;
+}
+@keyframes wave-move {
+  from { transform: translateX(-15px);
+     scale: 1;
+   }
+  to   { transform: translateX(0px);
+   
+   }
+
+}
+
+@keyframes bg-switch {
+  0%{
+    fill: var(--blue-navy);
+  }
+  50%{
+    fill: var(--blue-dark);
+  }
+  70%{
+    fill: var(--blue-main);
+  }
+  to{
+    fill: var(--blue-main);
+  }
+}
+
+
+button{
+ width: 50%;
+ height: 40px;
+ border-radius: 5px;
+ border: 0.5px solid var(--text-muted);
+ background-color: transparent;
+ place-self: center;
+ position: absolute;
+ bottom: 5rem;
+} 
+.tip{
+  position: absolute;
+  bottom: 15px;
+  right: 20px;
+}
+button a{
+  text-decoration: none;
+  color: black;
+  text-align: center;
+}
+
+/* ----------------------------------------------------------------------------
+END OF PAGE ONE STYLING
+----------------------------------------------------------------------------
+ */
+
+
+
+
+ /* -------------------------------------
+ SECTION OR PAGE TWO STYLING
+ ------------------------------------- */
+
+.first{
+  color: var(--blue-mid);
+  margin: 1rem;
+}
+
+#showcase h1{
+  color: var(--blue-navy);
+  font-family: 'Playfair Display', serif;
+  margin-top: px;
+  padding: 0;
+} 
+
+#showcase p:nth-child(2){
+color: var(--text-muted);
+}
+/* .main-flex{
+  display: flex;
+  flex-direction: row;
+  width: 70vw;
+  height: 70vw;
+  background-color: var(--blue-light);
+  border-radius: 10px;
+  border: 0.1px solid var(--blue-mid);
+}
+
+ .typing{
+    text-shadow: 2px 2px 0 dodgerblue;
+    font-size: 1rem;
+    width: 43ch;
+    overflow: hidden;
+    white-space: nowrap;
+     animation: type 20s steps(42) infinite alternate;
+
+ }
+
+ @keyframes type {
+   0%{
+    width: 0ch;
+   }
+    90%{
+   width: 42ch;
+    }
+    100%{
+   width: 42ch;
+    }
+}
+ 
+
+  span.cursor{
+     color: white;
+    font-weight: 300;
+   animation: blink 1s step-end infinite;
+   animation-delay: 13s;
+   display: inline;
+ }
+ @keyframes blink {
+    50%{
+        opacity: 0;
+    }
+   100%{
+        opacity: 1;
+    } 
+ }
+
+
+  */
+
+
+  /* Hide all radio inputs */
+/* ── Slider ── */
+input[name="slider"] { display: none; }
+
+.slider-container {
+  width: 100%;
+  max-width: 780px;
+  background: var(--white);
+  border-radius: 24px;
+  box-shadow: 0 8px 40px rgba(30, 58, 138, 0.10);
+  overflow: hidden;
+}
+
+.track {
+  display: flex;
+  flex-direction: row;
+  width: 500%;
+  transition: transform 0.5s ease;
+}
+.slide {
+  width: calc(100% / 5);
+}
+
+#slide1:checked ~ .slider-container .track { transform: translateX(0%); }
+#slide2:checked ~ .slider-container .track { transform: translateX(-20%); }
+#slide3:checked ~ .slider-container .track { transform: translateX(-40%); }
+#slide4:checked ~ .slider-container .track { transform: translateX(-60%); }
+#slide5:checked ~ .slider-container .track { transform: translateX(-80%); }
+
+/* ── Slide header ── */
+.slide-header {
+  padding: 2rem 2rem 1rem;
+  border-bottom: 1px solid var(--blue-light);
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+.slide-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  color: var(--blue-light);
+  line-height: 1;
+  user-select: none;
+}
+.slide-meta h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: var(--blue-dark);
+}
+.slide-meta p {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  margin-top: 0.3rem;
+  line-height: 1.5;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.7rem;
+}
+.tag {
+  background: var(--blue-light);
+  color: var(--blue-dark);
+  font-size: 0.75rem;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-weight: 500;
+}
+.slide-demo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  padding: 2rem;
+  background: var(--bg);
+}
+
+/* ── Nav ── */
+.techniques {
+  width: 20px;
+  height: 3px;
+  display: block;
+  background-color: var(--blue-navy);
+  border-radius: 2px;
+  margin: 3px;
+}
+.arrow {
+  width: 36px;
+  height: 36px;
+  border: 2px solid var(--blue-main);
+  border-radius: 50%;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20px;
+  color: var(--blue-main);
+  transition: background-color 0.2s, color 0.2s;
+  user-select: none;
+}
+.arrow:hover {
+  background: var(--blue-main);
+  color: var(--white);
+}
+.pill {
+  width: 24px;
+  height: 10px;
+  border: 2px solid var(--blue-mid);
+  border-radius: 999px;
+  cursor: pointer;
+  display: block;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+#slide1:checked ~ .slider-container .arrow-s1 { display: flex; }
+#slide2:checked ~ .slider-container .arrow-s2 { display: flex; }
+#slide3:checked ~ .slider-container .arrow-s3 { display: flex; }
+#slide4:checked ~ .slider-container .arrow-s4 { display: flex; }
+#slide5:checked ~ .slider-container .arrow-s5 { display: flex; }
+
+#slide1:checked ~ .slider-container label[for="slide1"].pill,
+#slide2:checked ~ .slider-container label[for="slide2"].pill,
+#slide3:checked ~ .slider-container label[for="slide3"].pill,
+#slide4:checked ~ .slider-container label[for="slide4"].pill,
+#slide5:checked ~ .slider-container label[for="slide5"].pill {
+  background-color: var(--blue-main);
+  border-color: var(--blue-main);
+}
+
+/* ── Nav bar ── */
+.nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--blue-light);
+}
+
+/* ── Box (shared wrapper for spinner, badge, toggle) ── */
+.box {
+  background-color: var(--blue-dark);
+  width: 150px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  position: relative;
+}
+.box-lg{
+  width: 300px;
+  background-color: var(--blue-dark);
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  position: relative;
+}
+/* ── Slide 1: Loading Spinner ── */
+.load {
+  width: 2rem;
+  height: 2rem;
+  background-color: transparent;
+  border: 2px solid var(--blue-mid);
+  border-top: 2px solid var(--white);
+  border-radius: 50%;
+  animation: load 1s linear infinite;
+}
+@keyframes load {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Slide 2: Typing Effect ── */
+.typing {
+  text-shadow: 2px 2px 0 var(--blue-navy);
+  font-size: 0.75rem;
+  width: 40ch;
+  overflow: hidden;
+  white-space: nowrap;
+  color: var(--white);
+  animation: type 15s steps(80) infinite alternate;
+}
+@keyframes type {
+  0%   { width: 0ch; }
+  90%  { width: 40ch; }
+  100% { width: 40ch; }
+}
+span.cursor {
+  color: var(--blue-mid);
+  font-weight: 300;
+  animation: blink 1s step-end infinite;
+  animation-delay: 13s;
+  display: inline;
+  font-size: 1.2rem;
+}
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* ── Slide 3: Pulse Badge ── */
+.fa-bell{
+  font-size: 3rem;
+  color: var(--white);
+  position: relative;
+}
+.badge {
+  position: absolute;
+  top: 43px;
+  right: 43px;
+  background-color: #EF4444;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  font-size: 0.65rem;
+  text-align: center;
+  line-height: 18px;
+  color: var(--white);
+  font-weight: 600;
+  z-index: 1;
+}
+.badge::after {
+  content: "";
+  position: absolute;
+  top: 0; right: 0;
+  background-color: #EF4444;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  z-index: -1;
+  animation: expand 3s ease-in-out infinite;
+}
+@keyframes expand {
+  0%   { scale: 1; opacity: 0.75; }
+  100% { scale: 2.5; opacity: 0; }
+}
+
+/* ── Slide 4: Hamburger Toggle ── */
+.techniques {
+  width: 20px;
+  height: 3px;
+  display: block;
+  background-color: var(--white);
+  border-radius: 2px;
+  margin: 3px;
+  transition: all 0.5s ease-in-out;
+}
+.box label {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+#menu-toggle:checked + label span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+#menu-toggle:checked + label span:nth-child(2) {
+  opacity: 0;
+}
+#menu-toggle:checked + label span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+/* ── Slide 5: Card Hover Flip ── */
+.contain {
+  width: 280px;
+  height: 180px;
+  perspective: 800px;
+}
+.hover-card {
+  width: 100%;
+  height: 100%;
+  box-shadow: 0 8px 24px rgba(30, 58, 138, 0.15);
+  border-radius: 16px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.7s ease;
+}
+.front, .back {
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  padding: 20px;
+  display: grid;
+  align-items: center;
+  position: absolute;
+  top: 0; left: 0;
+  backface-visibility: hidden;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  text-align: center;
+}
+.front {
+  background-color: var(--white);
+  color: var(--blue-navy);
+  border: 2px solid var(--blue-light);
+  transform: rotateY(0deg);
+}
+.back {
+  background-color: var(--blue-dark);
+  color: var(--white);
+  transform: rotateY(180deg);
+}
+.hover-card:hover {
+  transform: rotateY(180deg);
+}
+
+                    /*  FOOTER STYLING */
+ footer{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--blue-navy);
+  color: var(--blue-mid);
+  min-height: 20vh;
+  gap: 3rem;
+  padding: 0.3rem;
+  
+ }         
+ 
+ .footer-name {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 20px;
+  color: white;
+}
+
+
+ 
