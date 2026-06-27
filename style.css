@@ -35,6 +35,7 @@ STYLING FOR FIRST SECTION OR FIRST PAGE
 .hero{
   position: relative;
   background-color: var(--blue-light);
+  min-height: 100vh;
 
 }
 .hero p{
