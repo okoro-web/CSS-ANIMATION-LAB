@@ -26,7 +26,8 @@ section{
   align-self: center;
   justify-content: center;
   overflow: hidden;
-  
+  min-height: 100dvh;       /* modern mobile override */
+
 }
 
 /* --------------------------------------------------------------------------------
@@ -36,8 +37,10 @@ STYLING FOR FIRST SECTION OR FIRST PAGE
   position: relative;
   background-color: var(--blue-light);
   min-height: 100vh;
-
+  min-height: 100dvh;       /* modern mobile override */
 }
+
+
 .hero p{
   color: var(--blue-mid);
   margin-bottom: 10px;
